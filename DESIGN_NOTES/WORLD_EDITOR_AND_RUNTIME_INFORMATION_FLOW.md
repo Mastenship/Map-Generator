@@ -4,6 +4,8 @@
 **Status:** Design discussion and working directions. Not an adopted software stack, schema, implementation, or replacement for all prior research.  
 **Relationship:** This is a dated extension of the [World Generator Rebuild Design Notebook](World_Generator_Rebuild_Design_Notebook.md). It supersedes the earlier SVG-first DM-display direction where inconsistent, while preserving the historical COT source, working drafts and grid reference for review.
 
+**Follow-up brainstorming (2026-12-30):** [Semantic objects, LLM authoring and live DM improvisation](SEMANTIC_OBJECTS_AND_LIVE_DM_AUTHORING_BRAINSTORM.md) records the architect's subsequent questions about the original generator as construction-state context, specialized LLM construction tools, table-like object inspectors, DM-only notes vs character perceptual properties, taphonomic signatures, and editing the map before the next parser/narrative input. It also preserves optional implementation ideas and open questions; none is a selected schema or technology.
+
 ## 1. Problem and current direction
 
 **DM ACCEPTED / USER-ESTABLISHED:** The historical generator is not suitable as the implementation of the desired new application. Rebuild the generator and parser from a fresh engineering foundation. Preserve the spirit of layered, causally grounded LLM-assisted map creation: the human DM should not have to design every detail unaided. The DM collaborates with LLMs when creating maps and can inspect, correct and change the resulting environment.
