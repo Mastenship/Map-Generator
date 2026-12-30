@@ -9,6 +9,8 @@
 
 See the new [World Editor Rebuild — Graphical Direction and Information Flow](WORLD_EDITOR_AND_RUNTIME_INFORMATION_FLOW.md) for the fuller discussion, boundaries, candidate technologies (Three.js is proposed, not selected), first prototype and open questions. Where older SVG-centered discussions differ from this direction, preserve them as historical design notes rather than requirements for the new interface. Existing source, COT drafts and grid tools are unchanged.
 
+**Further brainstorming:** [Semantic objects, LLM authoring and live DM improvisation](SEMANTIC_OBJECTS_AND_LIVE_DM_AUTHORING_BRAINSTORM.md) records the construction-state handoff from the old generator, tool-assisted spatial construction, non-graphical object properties, taphonomic evidence, DM-only notes, observer-specific parser projections and live edits before sending the next turn. These are exploratory ideas, not finalized specifications.
+
 ## Core purpose
 
 The world must exist independently of a character LLM's narrative fluency. During play, character observation, inference, and intention must not become authoritative environmental facts merely because they sound plausible. **Unknown does not mean nonexistent; unknown also does not license invention.** The DM adjudicates consequential unknowns. Human DMs and players must also be able to use and see the world.
