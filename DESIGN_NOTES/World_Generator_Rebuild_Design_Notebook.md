@@ -3,6 +3,12 @@
 **Status:** Working notes, not finalized architecture. **Started:** 2026-10-19.
 **Goal:** Preserve the world-building ideas from the design discussion. Track established requirements separately from proposed engineering choices.
 
+## 2026-12-30 — Current rebuild direction: graphical world editor and runtime information flow
+
+**DM-established:** Rebuild the generator/parser on a fresh engineering foundation while preserving the layered, LLM-assisted world-building method. Move beyond SVG as the primary DM-facing interaction surface toward a simple, interactive 3D map/editor: movable camera, multiple views, wireframe or basic color, selectable overlays and direct environmental edits. Continue map-first development before the ChaOS Stage Three lift. The parser delivers a character-dependent perceptual slice; DM narrative/extraordinary observations and relevant committed character STATE enter the same cognitive cycle. The DM ordinarily does not countermand parser output, but can supply results for unsupported mechanics.
+
+See the new [World Editor Rebuild — Graphical Direction and Information Flow](WORLD_EDITOR_AND_RUNTIME_INFORMATION_FLOW.md) for the fuller discussion, boundaries, candidate technologies (Three.js is proposed, not selected), first prototype and open questions. Where older SVG-centered discussions differ from this direction, preserve them as historical design notes rather than requirements for the new interface. Existing source, COT drafts and grid tools are unchanged.
+
 ## Core purpose
 
 The world must exist independently of a character LLM's narrative fluency. During play, character observation, inference, and intention must not become authoritative environmental facts merely because they sound plausible. **Unknown does not mean nonexistent; unknown also does not license invention.** The DM adjudicates consequential unknowns. Human DMs and players must also be able to use and see the world.
