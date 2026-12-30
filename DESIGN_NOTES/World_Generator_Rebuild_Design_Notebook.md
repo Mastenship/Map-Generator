@@ -11,6 +11,8 @@ See the new [World Editor Rebuild — Graphical Direction and Information Flow](
 
 **Further brainstorming:** [Semantic objects, LLM authoring and live DM improvisation](SEMANTIC_OBJECTS_AND_LIVE_DM_AUTHORING_BRAINSTORM.md) records the construction-state handoff from the old generator, tool-assisted spatial construction, non-graphical object properties, taphonomic evidence, DM-only notes, observer-specific parser projections and live edits before sending the next turn. These are exploratory ideas, not finalized specifications.
 
+**DM-endorsed follow-up direction:** [Incremental map construction, deterministic validation and live rendering](INCREMENTAL_MAP_CONSTRUCTION_VALIDATION_AND_LIVE_RENDERING.md) records the cumulative working-map updates, independent mechanical checks, and graphical refresh after each completed COT. It extends the original pass-through approach (earlier intermediate visual previews were optional). It also distinguishes incomplete drafts from invalid data, renderability from parser compatibility, and proposes deterministic final assembly and precise asset preservation. Exact schemas, tools and implementation remain open.
+
 ## Core purpose
 
 The world must exist independently of a character LLM's narrative fluency. During play, character observation, inference, and intention must not become authoritative environmental facts merely because they sound plausible. **Unknown does not mean nonexistent; unknown also does not license invention.** The DM adjudicates consequential unknowns. Human DMs and players must also be able to use and see the world.
