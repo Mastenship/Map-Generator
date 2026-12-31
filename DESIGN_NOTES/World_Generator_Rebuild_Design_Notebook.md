@@ -19,6 +19,8 @@ See the new [World Editor Rebuild — Graphical Direction and Information Flow](
 
 **Character-facing prose and the turn sequence (2026-12-31):** The DM established that the character is never handed JSON, IDs or other code. The parser's last step is [rich, steady prose](CHARACTER_FACING_PROSE_AND_TURN_SEQUENCE.md) married to the DM's input each turn, followed by the character's call for a low-salience memory scan. ChaOS counterpart: [Turn Input and the Shadow Memory Scan](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/blob/main/CHARACTER_OPERATING_SYSTEM_WIP_NOTES/07_TURN_INPUT_AND_SHADOW_SCAN.md).
 
+**DM-screen controls (2026-12-31):** ChaOS will eventually need a context dial, a way to end a scene, and a display of what Shadow found. See [World editor, section 7](WORLD_EDITOR_AND_RUNTIME_INFORMATION_FLOW.md#7-dm-screen-controls-that-chaos-will-need). The [README](../README.md) lists the current reading order and how these notes pair with ChaOS.
+
 ## Core purpose
 
 The world must exist independently of a character LLM's narrative fluency. During play, character observation, inference, and intention must not become authoritative environmental facts merely because they sound plausible. **Unknown does not mean nonexistent; unknown also does not license invention.** The DM adjudicates consequential unknowns. Human DMs and players must also be able to use and see the world.

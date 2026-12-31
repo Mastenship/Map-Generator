@@ -76,6 +76,8 @@ flowchart TD
   Prop --> Gov["ChaOS governance / DM world resolution as applicable"]
 ```
 
+**Update (2026-12-31):** Between "Character-specific MAP_DATA" and "ChaOS cycle input" there is now a prose step. The slice is turned into rich, steady prose and married to the DM's input before the character sees it. See [Character-facing prose and the turn sequence](CHARACTER_FACING_PROSE_AND_TURN_SEQUENCE.md).
+
 During play the map generator need not generate a new map every turn. Preserve the static authored baseline and authoritative runtime changes (opened doors, relocated objects, resolved movement, elapsed-time events). The DM-facing visual editor and parser access the same current world representation while serving different functions. Ordinary maintenance of an occupied inn can return furnishings to their previous arrangement if a relevant intervening activity is established; a chair in an abandoned farmhouse does not move merely because time passes.
 
 If the DM establishes a door opening, record that actual world change, recompute the relevant accessible geometry/perception and send the permitted narrative and parser slice together with the pertinent committed character state. The exact synchronization of these inputs (including snapshot identifiers and any changed abilities in the same cycle) is an open engineering question. Do not leak the full map or unobserved changes to the character.
@@ -99,3 +101,17 @@ The parser does not adjudicate psychological significance, trust, fear or durabl
 **PROPOSED, not an imposed scope limit:** Begin with two connected rooms, a door, a movable chair, a light and a character marker. Establish a shared coordinate convention and world records; display their geometry in a basic interactive viewport; demonstrate camera changes and DM-authorized edits; save/reload; then show different parser slices from different positions, door/light conditions and sensory-capability fixtures. Include a DM-supplemented unsupported perception case. Later reconnect layered assisted generation (e.g. authorize a room or object through a structured tool) and broaden map scope. Use mock character capability records to test the parser before lifting ChaOS.
 
 **OPEN:** Data model for 3D geometry, object identities, parent/child maps, floor/elevation and coordinate frames; reusable asset definitions versus instances; persistence, runtime overlay and revision model; selection and authoring tools; visibility and occlusion; sensory/profile exchange and epistemic limits; DM-only vs character-permitted channels; how action outcomes and position changes feed back from play; exact frontend, storage and implementation stack. Decide the first engineering slice with the DM. No graphics editor, generator, parser, or ChaOS lift has been built or measured by these notes.
+
+## 7. DM-screen controls that ChaOS will need
+
+**Added 2026-12-31.** These come from the ChaOS side. None is needed for the first map prototype. They are recorded here so the DM's screen leaves room for them.
+
+| Control | What it does | Status |
+| --- | --- | --- |
+| Context dial | Sets how much of the earlier scene the character's LLM keeps in view: little for an errand, much more for a deep or important scene | DM-established need; form is open |
+| End scene | Lets the DM say a scene is over. It would close the scene for the dial, and end ChaOS effects that last until a "scene transition" | PROPOSED |
+| Shadow display | Shows the DM which old memory caused a feeling. The character only feels it | DM-established need; a later add-on |
+
+Leaving a room is a map fact. Ending a scene is the DM's judgment, so the map should not decide it alone.
+
+ChaOS side: [WIP 08 — Memory reframing and context](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/blob/main/CHARACTER_OPERATING_SYSTEM_WIP_NOTES/08_MEMORY_REFRAMING_AND_CONTEXT.md), [Stage Three 06 — Context and memory retrieval](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/blob/main/CHAOS_STAGE_3_PROJECT/06_CONTEXT_AND_MEMORY_RETRIEVAL.md) and [WIP 06 — Spatial effects](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/blob/main/CHARACTER_OPERATING_SYSTEM_WIP_NOTES/06_SPATIAL_REFERENCES_AND_EFFECT_EXPIRY.md).
