@@ -13,6 +13,8 @@ See the new [World Editor Rebuild — Graphical Direction and Information Flow](
 
 **DM-endorsed follow-up direction:** [Incremental map construction, deterministic validation and live rendering](INCREMENTAL_MAP_CONSTRUCTION_VALIDATION_AND_LIVE_RENDERING.md) records the cumulative working-map updates, independent mechanical checks, and graphical refresh after each completed COT. It extends the original pass-through approach (earlier intermediate visual previews were optional). It also distinguishes incomplete drafts from invalid data, renderability from parser compatibility, and proposes deterministic final assembly and precise asset preservation. Exact schemas, tools and implementation remain open.
 
+**Place memory (2026-12-31):** [Last-seen place record](LAST_SEEN_PLACE_RECORD.md) records the DM-accepted direction to pursue memory of locations: a separate, per-character record of places as last seen, which can go stale. Its ChaOS counterpart is [Place Memory](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/blob/main/CHARACTER_OPERATING_SYSTEM_WIP_NOTES/05_PLACE_MEMORY.md). The mechanism is proposed, not adopted.
+
 ## Core purpose
 
 The world must exist independently of a character LLM's narrative fluency. During play, character observation, inference, and intention must not become authoritative environmental facts merely because they sound plausible. **Unknown does not mean nonexistent; unknown also does not license invention.** The DM adjudicates consequential unknowns. Human DMs and players must also be able to use and see the world.
