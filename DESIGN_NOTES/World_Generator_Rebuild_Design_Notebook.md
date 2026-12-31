@@ -15,6 +15,8 @@ See the new [World Editor Rebuild — Graphical Direction and Information Flow](
 
 **Place memory (2026-12-31):** [Last-seen place record](LAST_SEEN_PLACE_RECORD.md) records the DM-accepted direction to pursue memory of locations: a separate, per-character record of places as last seen, which can go stale. Its ChaOS counterpart is [Place Memory](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/blob/main/CHARACTER_OPERATING_SYSTEM_WIP_NOTES/05_PLACE_MEMORY.md). The mechanism is proposed, not adopted.
 
+**Spatial references and condition reports (2026-12-31):** [This note](SPATIAL_REFERENCES_AND_CONDITION_REPORTS.md) records two further problems the DM identified as important: giving the character neutral references for things it acts on, and reporting distance, view and exits only from what the character can perceive. Its ChaOS counterpart is [Spatial References and Ending Spatial Effects](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/blob/main/CHARACTER_OPERATING_SYSTEM_WIP_NOTES/06_SPATIAL_REFERENCES_AND_EFFECT_EXPIRY.md). The mechanisms are proposed, not adopted.
+
 ## Core purpose
 
 The world must exist independently of a character LLM's narrative fluency. During play, character observation, inference, and intention must not become authoritative environmental facts merely because they sound plausible. **Unknown does not mean nonexistent; unknown also does not license invention.** The DM adjudicates consequential unknowns. Human DMs and players must also be able to use and see the world.

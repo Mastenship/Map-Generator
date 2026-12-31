@@ -3,7 +3,7 @@
 **Recorded:** 2026-12-31  
 **Status:** Exploratory design note. Nothing here is implemented, and no schema or technology is selected.  
 **ChaOS companion:** [Place Memory (ChaOS WIP notes)](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/blob/main/CHARACTER_OPERATING_SYSTEM_WIP_NOTES/05_PLACE_MEMORY.md). That file covers what place memory means for the character. This one covers how the parser side could build, store and deliver it.  
-**Related notes here:** [World editor and runtime information flow](WORLD_EDITOR_AND_RUNTIME_INFORMATION_FLOW.md), [Semantic objects and live DM authoring](SEMANTIC_OBJECTS_AND_LIVE_DM_AUTHORING_BRAINSTORM.md), [Incremental construction and live rendering](INCREMENTAL_MAP_CONSTRUCTION_VALIDATION_AND_LIVE_RENDERING.md).
+**Related notes here:** [Spatial references and condition reports](SPATIAL_REFERENCES_AND_CONDITION_REPORTS.md), [World editor and runtime information flow](WORLD_EDITOR_AND_RUNTIME_INFORMATION_FLOW.md), [Semantic objects and live DM authoring](SEMANTIC_OBJECTS_AND_LIVE_DM_AUTHORING_BRAINSTORM.md), [Incremental construction and live rendering](INCREMENTAL_MAP_CONSTRUCTION_VALIDATION_AND_LIVE_RENDERING.md).
 
 ## 1. Direction and problem
 
