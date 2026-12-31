@@ -34,7 +34,7 @@ The field list is illustrative.
 2. **Previews never write.** The proposed observer preview lets the DM check a view before play. The character has not seen it.
 3. **Never refresh from the true map.** If staff move a chair while the character is away, the record still shows the old position until the character looks again.
 4. **Not seen is not the same as absent.** Unvisited space stays unknown.
-5. **Label it as remembered.** Send it apart from the current slice, so it cannot be mistaken for present perception.
+5. **Label it as remembered.** Word it as memory, apart from what is perceived now, so it cannot be mistaken for present perception. It reaches the character as [prose, not data](CHARACTER_FACING_PROSE_AND_TURN_SEQUENCE.md).
 6. **Keep it out of the map file.** The world map stays independent of any observer. The record is separate play data.
 
 ## 4. How DM edits affect it
