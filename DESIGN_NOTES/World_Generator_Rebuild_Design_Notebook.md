@@ -17,6 +17,8 @@ See the new [World Editor Rebuild — Graphical Direction and Information Flow](
 
 **Spatial references and condition reports (2026-12-31):** [This note](SPATIAL_REFERENCES_AND_CONDITION_REPORTS.md) records two further problems the DM identified as important: giving the character neutral references for things it acts on, and reporting distance, view and exits only from what the character can perceive. Its ChaOS counterpart is [Spatial References and Ending Spatial Effects](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/blob/main/CHARACTER_OPERATING_SYSTEM_WIP_NOTES/06_SPATIAL_REFERENCES_AND_EFFECT_EXPIRY.md). The mechanisms are proposed, not adopted.
 
+**Character-facing prose and the turn sequence (2026-12-31):** The DM established that the character is never handed JSON, IDs or other code. The parser's last step is [rich, steady prose](CHARACTER_FACING_PROSE_AND_TURN_SEQUENCE.md) married to the DM's input each turn, followed by the character's call for a low-salience memory scan. ChaOS counterpart: [Turn Input and the Shadow Memory Scan](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/blob/main/CHARACTER_OPERATING_SYSTEM_WIP_NOTES/07_TURN_INPUT_AND_SHADOW_SCAN.md).
+
 ## Core purpose
 
 The world must exist independently of a character LLM's narrative fluency. During play, character observation, inference, and intention must not become authoritative environmental facts merely because they sound plausible. **Unknown does not mean nonexistent; unknown also does not license invention.** The DM adjudicates consequential unknowns. Human DMs and players must also be able to use and see the world.

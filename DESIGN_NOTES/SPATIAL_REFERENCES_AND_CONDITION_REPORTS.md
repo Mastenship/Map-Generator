@@ -15,30 +15,31 @@ The parser can describe a gurney, but the character has no agreed way to say "th
 
 ### Proposed
 
-Every item in a slice carries a neutral, character-facing reference beside its description. The software privately matches it to the real map object.
+**Corrected 2026-12-31:** The character is never shown a label such as `OBJ_07`. See [Character-facing prose and the turn sequence](CHARACTER_FACING_PROSE_AND_TURN_SEQUENCE.md).
+
+Each thing the character perceives is described in plain, neutral words that stay the same from turn to turn. The character uses those words when it acts, and the software privately matches them to the real map object.
 
 | | Character sees | Software keeps |
 | --- | --- | --- |
-| Reference | `OBJ_07` | The internal map identity |
-| Description | An overturned steel gurney | Asset, history, DM notes |
+| What it is called | "the overturned steel gurney" | The internal map identity |
+| What is known about it | What the character has perceived | Asset, history, DM notes |
 
-Names and format are illustrative.
-
-- **Don't use the internal ID as the reference.** IDs in authored maps often say too much, as `SECRET_DOOR_02` would.
+- **Never show the internal ID.** It is code, and it can also say too much, as `SECRET_DOOR_02` would.
+- **Word similar things apart.** "The chair by the window" and "the chair by the door," not two identical chairs.
 - **Don't identify people the character hasn't recognized.** Describe a disguised acquaintance as a stranger.
-- **Don't announce sameness.** Reusing a reference on a later visit tells the character it is the same object. Whether to do so is open.
+- **Don't announce sameness.** Within a scene, steady wording helps. On a much later visit, wording such as "the same chair as before" does the character's recognizing for it. Whether and when to do so is open.
 
 ### The return trip
 
 ```mermaid
 flowchart LR
-  S["Slice: OBJ_07, an overturned gurney"] --> C["Character attempts: hide behind OBJ_07"]
-  C --> M["Software finds the real object and highlights it for the DM"]
+  S["Character reads: an overturned steel gurney"] --> C["Character attempts: I duck behind the overturned gurney"]
+  C --> M["Software matches the words to the real object and highlights it for the DM"]
   M --> D["DM resolves the attempt"]
   D --> W["World map updated if something changed"]
 ```
 
-The character's choice never changes the map by itself. If it names something not in its slice, or tries something nobody anticipated, the DM handles it as usual.
+The character's choice never changes the map by itself. If it names something it was not shown, or tries something nobody anticipated, the DM handles it as usual.
 
 ## 2. Condition reports
 
@@ -50,7 +51,7 @@ ChaOS spatial effects last until something changes: a threat is no longer near, 
 
 Send plain, perceivable facts with the slice:
 
-- distance, or a distance band, to each perceived person or object;
+- how far away each perceived person or object is, in words such as "a few steps ahead";
 - whether it is in view now, and if not, when it was last perceived;
 - exits the character can perceive or remembers;
 - clear space around the character.
@@ -78,8 +79,8 @@ This extends the two-room prototype and the last-seen test.
 
 ## 4. Open questions
 
-- Do references last for one turn, one scene, or the life of the object?
-- Exact distances or bands? ChaOS reasons in qualitative bands, while the map measures.
+- How long should an object keep the same wording: one scene, or as long as it is unchanged?
+- Which everyday phrases stand for which measured distances?
 - How is a group described, such as a crowd or a pile of debris?
 - How are heard or smelled things referenced when the source is unseen?
-- If ChaOS adopts its own spatial ID prefix, does the parser use it directly or translate?
+- If ChaOS adopts its own spatial ID prefix, how does the software connect it to the plain wording without showing it in the environment passage?

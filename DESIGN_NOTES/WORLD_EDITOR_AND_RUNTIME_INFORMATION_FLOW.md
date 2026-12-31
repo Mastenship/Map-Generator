@@ -10,6 +10,8 @@
 
 **Follow-up (2026-12-31):** [Spatial references and condition reports](SPATIAL_REFERENCES_AND_CONDITION_REPORTS.md) proposes how the character points at things in its slice, and how the parser reports changing conditions without revealing what the character cannot perceive. It is paired with the ChaOS [spatial references](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/blob/main/CHARACTER_OPERATING_SYSTEM_WIP_NOTES/06_SPATIAL_REFERENCES_AND_EFFECT_EXPIRY.md) note.
 
+**DM-established rule (2026-12-31):** No code reaches the character. The parser side ends by turning its result into rich, steady prose and marrying it to the DM's input. See [Character-facing prose and the turn sequence](CHARACTER_FACING_PROSE_AND_TURN_SEQUENCE.md), paired with the ChaOS [turn input and Shadow scan](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/blob/main/CHARACTER_OPERATING_SYSTEM_WIP_NOTES/07_TURN_INPUT_AND_SHADOW_SCAN.md) note.
+
 ## 1. Problem and current direction
 
 **DM ACCEPTED / USER-ESTABLISHED:** The historical generator is not suitable as the implementation of the desired new application. Rebuild the generator and parser from a fresh engineering foundation. Preserve the spirit of layered, causally grounded LLM-assisted map creation: the human DM should not have to design every detail unaided. The DM collaborates with LLMs when creating maps and can inspect, correct and change the resulting environment.
