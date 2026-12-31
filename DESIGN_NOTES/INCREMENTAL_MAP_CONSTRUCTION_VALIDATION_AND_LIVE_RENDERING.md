@@ -96,7 +96,7 @@ The intended final product is a complete map record rich enough for the DM displ
 
 ## 6. Relation to the parser and gameplay
 
-Construction is not the same as a character's cognitive cycle. The DM ultimately opens the authoritative map and may edit it on the fly. When the next gameplay input is prepared, the parser takes the pertinent current world revision and authorized character position/capabilities, calculates a perceptual slice, and supplies it alongside the DM's narrative and relevant committed ChaOS STATE.
+Construction is not the same as a character's cognitive cycle. The DM ultimately opens the authoritative map and may edit it on the fly. When the next gameplay input is prepared, the parser takes the pertinent current world revision and authorized character position/capabilities, calculates a perceptual slice, and supplies it alongside the DM's narrative and relevant committed ChaOS STATE. **Update (2026-12-31):** the slice reaches the character as [prose, never code](CHARACTER_FACING_PROSE_AND_TURN_SEQUENCE.md). The structured records described in this note are for the software, the DM and the authoring LLM.
 
 The parser checks discussed here concern structural compatibility and actual query execution, not certification that the character's interpretation is correct. Use separate tests for visibility and permitted sensory projections, including DM-only information leakage, unsupported sensory modes, and changes in the environment. The DM retains authority to supply extraordinary perceptions the software does not yet model. Do not duplicate the ChaOS governance mechanism inside the generator.
 

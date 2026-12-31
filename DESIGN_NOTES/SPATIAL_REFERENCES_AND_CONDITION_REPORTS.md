@@ -84,3 +84,4 @@ This extends the two-room prototype and the last-seen test.
 - How is a group described, such as a crowd or a pile of debris?
 - How are heard or smelled things referenced when the source is unseen?
 - If ChaOS adopts its own spatial ID prefix, how does the software connect it to the plain wording without showing it in the environment passage?
+- Some effects end with the scene, not with distance. The proposed "End scene" control is in [World editor, section 7](WORLD_EDITOR_AND_RUNTIME_INFORMATION_FLOW.md#7-dm-screen-controls-that-chaos-will-need).

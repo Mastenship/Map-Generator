@@ -2,7 +2,8 @@
 
 **Recorded:** 2026-12-30  
 **Status:** Brainstorming / exploratory design notes. The architect explicitly wants ideas preserved for later comparison, not a finalized schema, technology decision, implementation plan or new constitutional law.  
-**Companion:** [Graphical direction and runtime information flow](WORLD_EDITOR_AND_RUNTIME_INFORMATION_FLOW.md). Continue to preserve the historical generator and working drafts.
+**Companion:** [Graphical direction and runtime information flow](WORLD_EDITOR_AND_RUNTIME_INFORMATION_FLOW.md). Continue to preserve the historical generator and working drafts.  
+**Follow-ups (2026-12-31):** [Character-facing prose and the turn sequence](CHARACTER_FACING_PROSE_AND_TURN_SEQUENCE.md), [Spatial references and condition reports](SPATIAL_REFERENCES_AND_CONDITION_REPORTS.md), [Last-seen place record](LAST_SEEN_PLACE_RECORD.md). For carried items, see ChaOS [WIP 02 — Inventory](https://github.com/Mastenship/On-The-Top-Constraint-ChaOS/blob/main/CHARACTER_OPERATING_SYSTEM_WIP_NOTES/02_INVENTORY_DISCOVERY.md).
 
 ## 1. Directions from the Dungeon Master
 
@@ -95,7 +96,7 @@ The [indoor taphonomy stage](REVISED_COT_PASSTHROUGH_WORKING_DRAFT.txt) already 
 - How it came to be: a DM-established cause, chronological relation or linked historical event when known; leave genuinely unknown causes unspecified. This may be secret, or an interpretation rather than a settled fact.
 - Whether it materially changes geometry or mechanics: e.g., a paint chip is a semantic trace; a destroyed door is also a physical change to the world representation. Do not let a note and the geometry contradict one another silently.
 
-For a small first example (schema and names are illustrative, not approved):
+For a small first example (schema and names are illustrative, not approved). **This record stays behind the screen.** The character receives [prose, never code](CHARACTER_FACING_PROSE_AND_TURN_SEQUENCE.md):
 
 ```yaml
 object_id: OBJ_0042
